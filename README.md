@@ -167,8 +167,8 @@ docker compose exec fava bean-format /books/main.bean
 | 包 | 版本 | 说明 |
 | --- | --- | --- |
 | [beancount](https://beancount.github.io/) | ≥3.2.0 | 复式记账核心 |
-| [fava](https://beancount.github.io/fava/) | ≥1.30.8 | Web 界面 |
-| [fava-dashboards](https://github.com/andreasgerstmayr/fava-dashboards) | 2.0.0b2 | 仪表盘扩展 |
+| [fava](https://beancount.github.io/fava/) | ≥1.31 | Web 界面 |
+| [fava-dashboards](https://github.com/andreasgerstmayr/fava-dashboards) | ≥2.1.0 | 仪表盘扩展 |
 | [beancount-periodic](https://pypi.org/project/beancount-periodic/) | ≥0.2.1 | 周期性交易 |
 
 ## 故障排除
